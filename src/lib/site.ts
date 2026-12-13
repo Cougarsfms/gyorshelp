@@ -6,8 +6,8 @@ export const siteConfig = {
     "Book trusted, verified professionals for cleaning, repairs, caregiving, and everyday home services on demand.",
   url: "https://gyorshelp.com",
   ogImage: "/og.png",
-  email: "help@gyorshelp.com",
-  grievanceEmail: "grievance@gyorshelp.com",
+  email: "Support@GyorsHelp.com",
+  grievanceEmail: "Support@GyorsHelp.com",
   grievanceOfficer: "Aijaz",
   phone: "+91 7900114164",
   address:
