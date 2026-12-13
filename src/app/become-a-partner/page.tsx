@@ -3,6 +3,7 @@ import { PartnerCTA } from "@/components/sections/partner-cta";
 import { StatsSection } from "@/components/sections/stats";
 import { PageHero } from "@/components/shared/page-hero";
 import { Button } from "@/components/ui/button";
+import { siteConfig } from "@/lib/site";
 import Link from "next/link";
 import {
   ClipboardList,
@@ -55,7 +56,7 @@ export default function PartnerPage() {
             <Link href="#apply">Apply now</Link>
           </Button>
           <Button asChild size="xl" variant="outline">
-            <Link href="tel:+918000080000">
+            <Link href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
               <PhoneCall className="h-4 w-4" />
               Talk to a recruiter
             </Link>

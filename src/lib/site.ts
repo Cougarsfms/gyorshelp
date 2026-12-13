@@ -1,13 +1,18 @@
 export const siteConfig = {
   name: "Gyors",
+  legalName: "Cougars Facility Management LLP",
   tagline: "Reliable Help. Delivered Fast.",
   description:
     "Book trusted, verified professionals for cleaning, repairs, caregiving, and everyday home services on demand.",
-  url: "https://gyors.example.com",
+  url: "https://gyorshelp.com",
   ogImage: "/og.png",
-  email: "hello@gyors.com",
-  phone: "+91 80000 80000",
-  address: "Noida",
+  email: "help@gyorshelp.com",
+  grievanceEmail: "grievance@gyorshelp.com",
+  grievanceOfficer: "Aijaz",
+  phone: "+91 7900114164",
+  address:
+    "111A, Kailash IND, Estate B Wing BHD Godrej, Vikhroli Park Site, Vikhroli (W), Mumbai – 400079, India",
+  deleteAccountUrl: "https://backend-311476989793.asia-south1.run.app/delete-account",
   social: {
     twitter: "https://twitter.com/gyors",
     instagram: "https://instagram.com/gyors",
@@ -17,7 +22,7 @@ export const siteConfig = {
   },
   apps: {
     ios: "https://apps.apple.com/app/gyors/id000000000",
-    android: "https://play.google.com/store/apps/details?id=com.gyors",
+    android: "https://play.google.com/store/apps/details?id=com.customer.gyors",
   },
 } as const;
 

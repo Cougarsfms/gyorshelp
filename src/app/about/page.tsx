@@ -5,6 +5,7 @@ import { PageHero } from "@/components/shared/page-hero";
 import { StatsSection } from "@/components/sections/stats";
 import { TestimonialsCarousel } from "@/components/sections/testimonials";
 import { Button } from "@/components/ui/button";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -75,8 +76,9 @@ export default function AboutPage() {
             </p>
             <p className="lede mt-4">
               Two years on, we serve 25+ cities, employ 5,000+ verified pros, and
-              complete a job every minute somewhere in India. We’re just getting
-              started.
+              complete a job every minute somewhere in India. Operated by{" "}
+              <strong className="font-semibold text-secondary">{siteConfig.legalName}</strong>,
+              we’re just getting started.
             </p>
             <div className="mt-8">
               <Button asChild size="lg">

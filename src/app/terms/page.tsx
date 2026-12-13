@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/terms" },
 };
 
-const lastUpdated = "May 30, 2026";
+const lastUpdated = "December 2026";
 
 const sections: LegalSection[] = [
   {
@@ -20,9 +20,11 @@ const sections: LegalSection[] = [
       <>
         <p>
           These Terms and Conditions (&quot;Terms&quot;) constitute a legally binding agreement
-          between you and Gyors Technologies Pvt. Ltd. (&quot;Gyors,&quot; &quot;we,&quot;
-          &quot;us,&quot; or &quot;our&quot;) governing your access to and use of our website,
-          mobile application, and related services (collectively, the &quot;Platform&quot;).
+          between you and <strong>{siteConfig.legalName}</strong> (operating the{" "}
+          <strong>Gyors</strong> platform, &quot;Gyors,&quot; &quot;we,&quot; &quot;us,&quot;
+          or &quot;our&quot;) governing your access to and use of our website (gyorshelp.com),
+          mobile applications (Gyors and GYORS Expert), and related services (collectively, the
+          &quot;Platform&quot;).
         </p>
         <p>
           By creating an account, booking a service, or otherwise using the Platform, you
@@ -223,9 +225,9 @@ const sections: LegalSection[] = [
       <>
         <p>For questions about these Terms, contact:</p>
         <p>
-          <strong>Gyors Technologies Pvt. Ltd.</strong>
+          <strong>{siteConfig.legalName}</strong> (Operating <strong>{siteConfig.name}</strong>)
           <br />
-          {siteConfig.address}
+          Registered Office: {siteConfig.address}
           <br />
           Email:{" "}
           <a href={`mailto:${siteConfig.email}`} className="text-primary hover:underline">

@@ -54,9 +54,9 @@ export const metadata: Metadata = {
     "Gyors",
     "Urban Company alternative",
   ],
-  authors: [{ name: siteConfig.name }],
-  creator: siteConfig.name,
-  publisher: siteConfig.name,
+  authors: [{ name: siteConfig.legalName }],
+  creator: siteConfig.legalName,
+  publisher: siteConfig.legalName,
   category: "lifestyle",
   alternates: {
     canonical: "/",

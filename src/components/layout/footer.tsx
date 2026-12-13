@@ -41,10 +41,10 @@ const footerColumns = [
   {
     title: "Support",
     links: [
-      { label: "Help Center", href: "/help" },
+      { label: "Help Center", href: "/contact#faq" },
       { label: "Contact", href: "/contact" },
-      { label: "Service Guarantee", href: "/guarantee" },
-      { label: "Cancellation", href: "/cancellation" },
+      { label: "Service Guarantee", href: "/about" },
+      { label: "Cancellation", href: "/terms#bookings" },
     ],
   },
   {
@@ -52,8 +52,8 @@ const footerColumns = [
     links: [
       { label: "Privacy Policy", href: "/privacy" },
       { label: "Terms & Conditions", href: "/terms" },
-      { label: "Refund Policy", href: "/refunds" },
-      { label: "Cookies", href: "/cookies" },
+      { label: "Refund Policy", href: "/terms#payments" },
+      { label: "Cookies", href: "/privacy#cookies" },
     ],
   },
 ];
@@ -86,6 +86,10 @@ export function Footer() {
             <Logo size="lg" />
             <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">
               {siteConfig.description}
+            </p>
+            <p className="mt-3 max-w-md text-xs font-medium text-secondary/80">
+              Gyors is owned and operated by{" "}
+              <span className="font-semibold text-secondary">{siteConfig.legalName}</span>.
             </p>
 
             <div className="mt-7 space-y-3 text-sm">
@@ -152,7 +156,7 @@ export function Footer() {
                 <h4 className="text-sm font-semibold text-secondary">{col.title}</h4>
                 <ul className="mt-4 space-y-3 text-sm">
                   {col.links.map((link) => (
-                    <li key={link.href}>
+                    <li key={link.label}>
                       <Link
                         href={link.href}
                         className="text-muted-foreground transition-colors hover:text-primary"
@@ -170,7 +174,8 @@ export function Footer() {
         <div className="mt-14 flex flex-col items-start justify-between gap-6 border-t border-border/60 pt-8 sm:flex-row sm:items-center">
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2">
             <p className="text-xs text-muted-foreground">
-              © {new Date().getFullYear()} Gyors Technologies Pvt. Ltd. All rights reserved.
+              © {new Date().getFullYear()} {siteConfig.legalName}. All rights reserved. Gyors is a
+              brand operated by {siteConfig.legalName}.
             </p>
             <nav
               aria-label="Legal links"
@@ -191,6 +196,17 @@ export function Footer() {
               >
                 Terms & Conditions
               </Link>
+              <span className="hidden text-border sm:inline" aria-hidden>
+                ·
+              </span>
+              <a
+                href={siteConfig.deleteAccountUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                Account Deletion
+              </a>
             </nav>
           </div>
           <div className="flex items-center gap-2">

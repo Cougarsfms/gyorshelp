@@ -6,11 +6,11 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how Gyors collects, uses, stores, and protects your personal information when you use our website and mobile app.",
+    "Learn how Gyors (operated by Cougars Facility Management LLP) collects, uses, stores, and protects your personal information across our website and mobile apps.",
   alternates: { canonical: "/privacy" },
 };
 
-const lastUpdated = "May 30, 2026";
+const lastUpdated = "December 2026";
 
 const sections: LegalSection[] = [
   {
@@ -19,15 +19,19 @@ const sections: LegalSection[] = [
     content: (
       <>
         <p>
-          Gyors Technologies Pvt. Ltd. (&quot;Gyors,&quot; &quot;we,&quot; &quot;us,&quot; or
-          &quot;our&quot;) respects your privacy and is committed to protecting your personal
-          data. This Privacy Policy explains how we collect, use, disclose, and safeguard
-          information when you visit our website, use our mobile application, or book services
-          through our platform.
+          <strong>{siteConfig.legalName}</strong> (&quot;Company,&quot; &quot;we,&quot;
+          &quot;us,&quot; or &quot;our&quot;) owns and operates the{" "}
+          <strong>Gyors</strong> platform, including the website (
+          <strong>www.gyorshelp.com</strong>), the <strong>Gyors</strong> customer mobile
+          application, and the <strong>GYORS Expert</strong> service provider mobile
+          application (collectively, the &quot;Platform&quot;).
         </p>
         <p>
-          By using Gyors, you agree to the collection and use of information in accordance with
-          this policy. If you do not agree, please discontinue use of our services.
+          This Privacy Policy explains how {siteConfig.legalName} collects, uses, stores,
+          discloses, and safeguards your personal and device data in compliance with the
+          Information Technology Act, 2000, the SPDI Rules, 2011, Google Play User Data
+          policies, and Apple App Store privacy guidelines. By using Gyors, you agree to the
+          practices described in this policy.
         </p>
       </>
     ),
@@ -37,28 +41,34 @@ const sections: LegalSection[] = [
     title: "Information we collect",
     content: (
       <>
-        <p>We may collect the following categories of information:</p>
+        <p>We collect only the information necessary to deliver doorstep home services:</p>
         <ul>
           <li>
-            <strong>Account information:</strong> name, mobile number, email address, profile
-            photo, and saved addresses.
+            <strong>Account &amp; Personal Information:</strong> name, mobile number, email
+            address (optional), user/account ID, profile photo, saved home/service addresses,
+            and (for GYORS Expert service providers) KYC verification documents.
           </li>
           <li>
-            <strong>Booking information:</strong> service type, date and time, special
-            instructions, ratings, reviews, and communication with service professionals.
+            <strong>Booking &amp; Communication Information:</strong> service type, schedule,
+            special instructions, ratings, reviews, and in-app chat/AI concierge or support
+            messages.
           </li>
           <li>
-            <strong>Payment information:</strong> transaction IDs, payment method type, and
-            billing details. Card and UPI details are processed by PCI-compliant payment
-            partners — we do not store full card numbers.
+            <strong>Payment Information:</strong> booking amounts, wallet/coupon ledger,
+            transaction IDs, and billing details processed securely via PCI-compliant payment
+            partners (such as Razorpay). We do not store raw card numbers, CVV, or UPI PINs.
           </li>
           <li>
-            <strong>Device and usage data:</strong> IP address, browser type, device
-            identifiers, app version, pages viewed, and interaction logs.
+            <strong>Location Data:</strong> with your permission, approximate and precise GPS
+            location to verify serviceability, pin your doorstep address, match nearby
+            professionals, and show live arrival tracking. For GYORS Expert partners who toggle
+            &quot;Online&quot; or have an active job, background location updates enable nearby
+            job dispatch and customer arrival ETA tracking.
           </li>
           <li>
-            <strong>Location data:</strong> with your permission, GPS or approximate location
-            to match you with nearby professionals and enable live tracking.
+            <strong>Device &amp; Usage Data:</strong> push notification tokens (FCM / APNs),
+            IP address, browser/OS metadata, app version, and interaction logs for security
+            and reliability.
           </li>
         </ul>
       </>
@@ -71,16 +81,13 @@ const sections: LegalSection[] = [
       <>
         <p>We use personal information to:</p>
         <ul>
-          <li>Process and fulfil service bookings</li>
-          <li>Verify your identity and prevent fraud</li>
-          <li>Match you with verified service professionals</li>
-          <li>Send booking confirmations, reminders, and support messages</li>
-          <li>Improve our platform, services, and customer experience</li>
-          <li>Comply with legal obligations and resolve disputes</li>
-          <li>
-            Send promotional communications where you have opted in (you may opt out at any
-            time)
-          </li>
+          <li>Authenticate accounts (OTP login) and process/fulfil service bookings</li>
+          <li>Verify partner KYC identity and prevent fraud or misuse</li>
+          <li>Match customers with nearby verified service professionals</li>
+          <li>Send real-time booking confirmations, dispatch alerts, and support messages</li>
+          <li>Process payments, refunds, and GST invoicing</li>
+          <li>Improve platform reliability, safety, and customer experience</li>
+          <li>Comply with Indian legal, tax, and regulatory obligations</li>
         </ul>
       </>
     ),
@@ -90,38 +97,74 @@ const sections: LegalSection[] = [
     title: "How we share information",
     content: (
       <>
-        <p>We may share information with:</p>
+        <p>We may share information only as required to operate the Platform with:</p>
         <ul>
           <li>
             <strong>Service professionals</strong> — limited details needed to complete your
-            booking (name, address, contact number, service requirements)
+            booking (name, service address, contact number, service requirements)
           </li>
           <li>
-            <strong>Payment processors</strong> — to process transactions securely
+            <strong>Payment processors</strong> — such as Razorpay, to process UPI, card, and
+            net banking transactions securely
           </li>
           <li>
-            <strong>Technology partners</strong> — hosting, analytics, customer support, and
-            SMS/email delivery providers under strict confidentiality agreements
+            <strong>Technology partners</strong> — cloud hosting, SMS/OTP delivery, push
+            notification services, and customer support providers under strict confidentiality
+            obligations
           </li>
           <li>
-            <strong>Legal authorities</strong> — when required by law or to protect rights,
-            safety, and security
+            <strong>Legal authorities</strong> — when required by applicable law or to protect
+            user safety, rights, and security
           </li>
         </ul>
-        <p>We do not sell your personal information to third parties.</p>
+        <p>
+          <strong>{siteConfig.legalName}</strong> does not sell your personal information to
+          third parties.
+        </p>
       </>
     ),
   },
   {
     id: "retention",
-    title: "Data retention",
+    title: "Data retention and account deletion",
     content: (
-      <p>
-        We retain personal data only as long as necessary to provide services, comply with
-        legal obligations, resolve disputes, and enforce our agreements. Booking records are
-        typically retained for up to seven years for accounting and legal purposes. You may
-        request deletion of your account subject to applicable retention requirements.
-      </p>
+      <>
+        <p>
+          We retain personal data only as long as necessary to provide services, comply with
+          legal obligations, resolve disputes, and enforce our agreements. You may permanently
+          delete your Gyors account and associated personal data at any time:
+        </p>
+        <ul>
+          <li>
+            <strong>In-App Deletion (Immediate):</strong> Customer App →{" "}
+            <strong>Profile → Settings → Delete Account</strong>; GYORS Expert Provider App →{" "}
+            <strong>Side Menu → Delete Account</strong>.
+          </li>
+          <li>
+            <strong>Web / Email Deletion Request:</strong> Submit a request at{" "}
+            <a
+              href={siteConfig.deleteAccountUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline"
+            >
+              Gyors Account &amp; Data Deletion Page
+            </a>{" "}
+            or email{" "}
+            <a href={`mailto:${siteConfig.email}`} className="text-primary hover:underline">
+              {siteConfig.email}
+            </a>{" "}
+            (processed within 7 business days).
+          </li>
+          <li>
+            <strong>Deleted vs. Retained Data:</strong> Your profile details, phone number,
+            email, saved addresses, location pings, and push tokens are permanently erased or
+            anonymized. Anonymized booking/GST/payment invoices are retained for up to{" "}
+            <strong>7 years</strong> as required under Indian tax and accounting laws, and
+            fraud/dispute logs for up to <strong>90 days</strong>.
+          </li>
+        </ul>
+      </>
     ),
   },
   {
@@ -129,10 +172,10 @@ const sections: LegalSection[] = [
     title: "Security",
     content: (
       <p>
-        We implement appropriate technical and organisational measures — including encryption
-        in transit (TLS), access controls, and regular security reviews — to protect your
-        data. No method of transmission over the internet is 100% secure; we cannot guarantee
-        absolute security but work continuously to safeguard your information.
+        We implement industry-standard technical and organisational safeguards — including
+        HTTPS/TLS encryption in transit, role-based access controls, and regular security
+        reviews — to protect your personal data. While no transmission over the internet is
+        100% secure, we work continuously to safeguard your information.
       </p>
     ),
   },
@@ -141,20 +184,20 @@ const sections: LegalSection[] = [
     title: "Your rights",
     content: (
       <>
-        <p>Depending on applicable law, you may have the right to:</p>
+        <p>Depending on applicable law, you have the right to:</p>
         <ul>
           <li>Access and receive a copy of your personal data</li>
-          <li>Correct inaccurate or incomplete information</li>
-          <li>Request deletion of your data (subject to legal exceptions)</li>
-          <li>Withdraw consent for marketing communications</li>
-          <li>Lodge a complaint with a data protection authority</li>
+          <li>Correct inaccurate or incomplete profile information</li>
+          <li>Request permanent deletion of your account and personal data</li>
+          <li>Withdraw consent for location permissions or promotional communications</li>
+          <li>Raise a grievance with our Grievance Officer</li>
         </ul>
         <p>
           To exercise these rights, email us at{" "}
           <a href={`mailto:${siteConfig.email}`} className="text-primary hover:underline">
             {siteConfig.email}
           </a>{" "}
-          or use in-app account settings where available.
+          or use the in-app account settings.
         </p>
       </>
     ),
@@ -172,12 +215,12 @@ const sections: LegalSection[] = [
   },
   {
     id: "children",
-    title: "Children&apos;s privacy",
+    title: "Children's privacy",
     content: (
       <p>
-        Gyors is not intended for users under 18 years of age. We do not knowingly collect
-        personal information from children. If you believe we have collected data from a minor,
-        please contact us and we will delete it promptly.
+        Gyors is intended strictly for users aged 18 years and older. We do not knowingly
+        collect personal information from minors. If you believe we have collected data from
+        someone under 18, please contact us and we will delete it promptly.
       </p>
     ),
   },
@@ -195,18 +238,31 @@ const sections: LegalSection[] = [
   },
   {
     id: "contact",
-    title: "Contact us",
+    title: "Grievance Officer & contact us",
     content: (
       <>
-        <p>For privacy-related questions or requests, contact:</p>
         <p>
-          <strong>Gyors Technologies Pvt. Ltd.</strong>
+          For privacy questions, data deletion requests, or grievances under the Information
+          Technology Act, 2000, contact:
+        </p>
+        <p>
+          <strong>{siteConfig.legalName}</strong> (Operating <strong>{siteConfig.name}</strong>)
           <br />
-          {siteConfig.address}
+          Registered Office: {siteConfig.address}
           <br />
-          Email:{" "}
+          Grievance Officer: {siteConfig.grievanceOfficer}
+          <br />
+          Privacy Support Email:{" "}
           <a href={`mailto:${siteConfig.email}`} className="text-primary hover:underline">
             {siteConfig.email}
+          </a>
+          <br />
+          Grievance Email:{" "}
+          <a
+            href={`mailto:${siteConfig.grievanceEmail}`}
+            className="text-primary hover:underline"
+          >
+            {siteConfig.grievanceEmail}
           </a>
           <br />
           Phone:{" "}
@@ -229,7 +285,7 @@ export default function PrivacyPolicyPage() {
         align="left"
         eyebrow="Legal"
         title="Privacy Policy"
-        description="How Gyors collects, uses, and protects your personal information."
+        description={`How Gyors (operated by ${siteConfig.legalName}) collects, uses, and protects your personal information.`}
       />
       <LegalDocument sections={sections} lastUpdated={lastUpdated} />
     </>

@@ -7,13 +7,16 @@ export function StructuredData() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: siteConfig.name,
+    legalName: siteConfig.legalName,
     url: siteConfig.url,
+    email: siteConfig.email,
     logo: `${siteConfig.url}/logo.png`,
     sameAs: Object.values(siteConfig.social),
     contactPoint: [
       {
         "@type": "ContactPoint",
         telephone: siteConfig.phone,
+        email: siteConfig.email,
         contactType: "customer support",
         areaServed: "IN",
         availableLanguage: ["English", "Hindi"],
