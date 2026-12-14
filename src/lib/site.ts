@@ -4,14 +4,14 @@ export const siteConfig = {
   tagline: "Reliable Help. Delivered Fast.",
   description:
     "Book trusted, verified professionals for cleaning, repairs, caregiving, and everyday home services on demand.",
-  url: "https://gyorshelp.com",
+  url: "https://gyors.co",
   ogImage: "/og.png",
   email: "Support@GyorsHelp.com",
   grievanceEmail: "Support@GyorsHelp.com",
   grievanceOfficer: "Aijaz",
   phone: "+91 7900114164",
   address:
-    "111A, Kailash IND, Estate B Wing BHD Godrej, Vikhroli Park Site, Vikhroli (W), Mumbai – 400079, India",
+    "French Apartments T-1, Flat 402, Sector 16B, Gautam Budh Nagar, Uttar Pradesh, 201318, India",
   deleteAccountUrl: "https://backend-311476989793.asia-south1.run.app/delete-account",
   social: {
     twitter: "https://twitter.com/gyors",

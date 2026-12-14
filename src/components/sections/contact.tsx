@@ -304,7 +304,7 @@ function MapPlaceholder() {
           <MapPin className="h-6 w-6" />
         </div>
         <p className="mt-3 rounded-full bg-white/80 px-4 py-1.5 text-xs font-semibold text-secondary backdrop-blur">
-          Gyors HQ · Mumbai
+          Gyors HQ · Gautam Budh Nagar
         </p>
       </div>
     </div>

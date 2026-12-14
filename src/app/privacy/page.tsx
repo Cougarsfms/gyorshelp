@@ -22,7 +22,7 @@ const sections: LegalSection[] = [
           <strong>{siteConfig.legalName}</strong> (&quot;Company,&quot; &quot;we,&quot;
           &quot;us,&quot; or &quot;our&quot;) owns and operates the{" "}
           <strong>Gyors</strong> platform, including the website (
-          <strong>www.gyorshelp.com</strong>), the <strong>Gyors</strong> customer mobile
+          <strong>www.gyors.co</strong>), the <strong>Gyors</strong> customer mobile
           application, and the <strong>GYORS Expert</strong> service provider mobile
           application (collectively, the &quot;Platform&quot;).
         </p>

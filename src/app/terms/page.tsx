@@ -22,7 +22,7 @@ const sections: LegalSection[] = [
           These Terms and Conditions (&quot;Terms&quot;) constitute a legally binding agreement
           between you and <strong>{siteConfig.legalName}</strong> (operating the{" "}
           <strong>Gyors</strong> platform, &quot;Gyors,&quot; &quot;we,&quot; &quot;us,&quot;
-          or &quot;our&quot;) governing your access to and use of our website (gyorshelp.com),
+          or &quot;our&quot;) governing your access to and use of our website (gyors.co),
           mobile applications (Gyors and GYORS Expert), and related services (collectively, the
           &quot;Platform&quot;).
         </p>
